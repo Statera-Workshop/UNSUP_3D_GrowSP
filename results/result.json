@@ -1,0 +1,17 @@
+{
+ "name": "xss4_growsp",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "point mIoU (4 classes), 32 clusters with majority labels",
+ "value": 0.2001,
+ "chance": 0.1964,
+ "first10_loss": 1.2566,
+ "last10_loss": 0.54779,
+ "gpu_h": 0.399,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 21:49",
+ "notes": "GrowSP (Zhang et al. 2023): super-points grow by merging while a network is trained on clusters of their features (semantic primitives); class IoU [0.681, 0.109, 0.01, 0.001], reference [0.689, 0.086, 0.01, 0.0]; 12000 steps, batch 8; peak VRAM 6.6 GiB; seed 777"
+}
